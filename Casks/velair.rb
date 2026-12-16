@@ -1,5 +1,5 @@
 cask "velair" do
-  arch arm: "-arm64", intel: ""
+  arch arm: "-arm64"
 
   version "0.5.9"
   sha256 arm:   "ba4bfd906d0e7408338b7500edb19129f1bdb1ba39a54f0c6e15072b3f48f1f5",
@@ -17,7 +17,7 @@ cask "velair" do
   end
 
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Velair.app"
 
