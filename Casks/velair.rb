@@ -1,9 +1,9 @@
 cask "velair" do
   arch arm: "-arm64"
 
-  version "0.5.14"
-  sha256 arm:   "a5cd5954dd8062c61dc6dbc4415ca974bed57d2fe8032c2d0e91cd89bbdd8b93",
-         intel: "7d44a7b6c801a2130852a4a1de45cb1742d3ad7f5ca7c6ce7d293629e0234474"
+  version "0.5.16"
+  sha256 arm:   "dd610ef9850b76609ebca379cc6a188d475e0510daf5be95cfff5115f178395a",
+         intel: "6a88eafea50f6ee42f6090a1ef66777817160252c26284eedc2961ed8522d406"
 
   url "https://github.com/JoSanson/velair/releases/download/v#{version}/Velair-#{version}#{arch}.dmg",
       verified: "github.com/JoSanson/velair/"
